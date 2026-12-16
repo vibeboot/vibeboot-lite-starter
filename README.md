@@ -60,7 +60,7 @@ VibeBoot starters have them wired up and tested. Same stack and the same agent f
 | | Lite (this repo) | [SaaS Starter](https://vibeboot.dev/templates/saas-starter?ref=lite-readme) | [AI Chatbot Starter](https://vibeboot.dev/templates/ai-chatbot-starter?ref=lite-readme) |
 | --- | :---: | :---: | :---: |
 | Price | **Free (MIT)** | **$49 one-time** | **$59 one-time** |
-| Next.js 16.4.5, React 19, TypeScript, Tailwind v4 | ✅ | ✅ | ✅ |
+| Next.js 16.5.2, React 19, TypeScript, Tailwind v4 | ✅ | ✅ | ✅ |
 | Landing page | ✅ | ✅ | ✅ |
 | `AGENTS.md`, `CLAUDE.md`, `.cursor/rules/` | ✅ | ✅ | ✅ |
 | Claude Code guardrails + slash commands (`.claude/`) | — | ✅ | ✅ |
